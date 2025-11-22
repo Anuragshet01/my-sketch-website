@@ -1,0 +1,58 @@
+<header>
+  <h1>My Sketch & Portrait Shop</h1>
+</header>
+
+<section class="hero">
+  <h2>Get Your Custom Portrait</h2>
+  <p>Hand-drawn sketches & personalised portrait artwork.</p>
+  <button onclick="scrollToGallery()">View My Work</button>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="item">
+    <img src="https://via.placeholder.com/300x350?text=Sketch+1" />
+    <button class="buy-btn" onclick="buyArt('Sketch 1', 499)">Buy for ₹499</button>
+  </div>
+
+  <div class="item">
+    <img src="https://via.placeholder.com/300x350?text=Sketch+2" />
+    <button class="buy-btn" onclick="buyArt('Sketch 2', 699)">Buy for ₹699</button>
+  </div>
+
+  <div class="item">
+    <img src="https://via.placeholder.com/300x350?text=Custom+Portrait" />
+    <button class="buy-btn" onclick="buyArt('Custom Portrait', 999)">Buy for ₹999</button>
+  </div>
+</section>
+
+<section class="contact-section">
+  <h2>Contact Me</h2>
+  <p style="margin-top:10px; font-size:1.2rem;">Phone: <span style="color:#00ffcc;">9880803605</span></p>
+
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea placeholder="Your Message" rows="4" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <div class="social-area">
+    <h3>Order via WhatsApp</h3>
+    <a href="https://wa.me/919880803605?text=Hi%2C%20I%20want%20a%20custom%20portrait" target="_blank">Chat on WhatsApp</a>
+
+    <h3>Pay Using UPI</h3>
+    <p>Scan or pay using UPI ID:</p>
+    <img src="https://via.placeholder.com/200x200?text=UPI+QR" />
+    <p class="upi-id">988080360519@ibl</p>
+
+    <h3>Instagram</h3>
+    <a href="https://instagram.com/YOUR_USERNAME" target="_blank">@YOUR_USERNAME</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 My Sketch Store | All Rights Reserved</p>
+</footer>
+
+<!-- Razorpay script (works only with real key) -->
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
