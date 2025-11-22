@@ -1,0 +1,46 @@
+body { background: #0d0d0d; color: white; font-family: Arial, sans-serif; margin: 0; }
+header { padding: 20px; text-align: center; background: #111; }
+
+.hero {
+  height: 60vh; display: flex; flex-direction: column;
+  justify-content: center; align-items: center; text-align: center;
+}
+
+.gallery {
+  padding: 40px; display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.item { background: #1a1a1a; padding: 15px; border-radius: 10px; }
+.item img { width: 100%; border-radius: 10px; }
+
+.buy-btn {
+  width: 100%; padding: 10px; background: #457b9d; border: none;
+  border-radius: 6px; color: white; cursor: pointer;
+}
+
+.contact-section { background: #111; padding: 40px; text-align: center; }
+
+.contact-form {
+  max-width: 500px; margin: auto; display: flex;
+  flex-direction: column; gap: 15px;
+}
+
+.contact-form input, .contact-form textarea {
+  padding: 10px; border-radius: 5px; border: none;
+}
+
+.contact-form button {
+  padding: 10px; background: #e63946; border: none;
+  color: white; cursor: pointer; border-radius: 6px;
+}
+
+.social-area img { margin-top: 10px; border-radius: 10px; }
+
+.upi-id { color: #00ffcc; font-size: 1.1rem; }
+
+footer {
+  background: #111; padding: 20px;
+  text-align: center; margin-top: 30px;
+}
